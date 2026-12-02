@@ -29,8 +29,6 @@ const categorias = [
 const Header = () => {
     const [menu, setMenu] = useState(false)
     
-    const handleCloseNav = () => setMenu(false)
-    
     return (
         <header className="header">
             <div className="header__content">
@@ -54,7 +52,7 @@ const Header = () => {
                             <li className="header__item" key={href}>
                                 <a 
                                     className="header__link" 
-                                    onClick={() => handleCloseNav()}
+                                    onClick={() => setMenu(false)}
                                     href={href}
                                 >
                                     {secao}
