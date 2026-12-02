@@ -39,12 +39,14 @@ const Header = () => {
                     <h3 className="header__name">Lucas Rodrigues</h3>
                 </div>
 
-                <img 
+                <button
                     className="header__menu-toggle" 
-                    src={!menu ? imgAbrir : imgFechar}
+                    type="button"
                     alt="Botão abrir e fechar menu mobile" 
                     onClick={() => setMenu(!menu)}
-                />
+                >
+                    <img src={!menu ? imgAbrir : imgFechar} />
+                </button>
 
                 <nav className={menu ? "header__nav header__nav--open" : "header__nav"}>
                     <ul className="header__categories">
