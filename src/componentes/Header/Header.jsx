@@ -28,7 +28,7 @@ const Header = () => {
                     className="header__menu-toggle" 
                     type="button"
                     alt="Botão abrir e fechar menu mobile" 
-                    onClick={() => setIsMenuOpen(!menu)}
+                    onClick={() => setIsMenuOpen(!isMenuOpen)}
                 >
                     <img src={isMenuOpen ? CloseMenu : OpenMenu} />
                 </button>
