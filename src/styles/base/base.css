@@ -2,7 +2,7 @@ body {
   
 }
 
-.info-box{
+.about__container{
     max-width: 1190px;
     padding: 100px 50px;
     margin: 0 auto
@@ -57,7 +57,7 @@ a{
         text-align: center;
     }
 
-    .info-box,
+    .about__container,
     .portfolio-box {
         max-width: 600px !important;
     }
