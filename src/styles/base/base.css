@@ -62,3 +62,13 @@ a{
         max-width: 600px !important;
     }
 }
+
+@media (max-width: 768px) {
+    .home {
+        padding: 30px;
+    } 
+
+    .home__name {
+        line-height: 1;
+    }
+}
