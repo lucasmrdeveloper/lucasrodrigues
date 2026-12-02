@@ -98,8 +98,11 @@
         cursor: pointer;
         display: inline;
         filter: invert();
-        height: 50px;
         z-index: 100;
+    }
+
+    .header__menu-toggle img {
+        height: 50px;
     }
 
     .header__categories {
