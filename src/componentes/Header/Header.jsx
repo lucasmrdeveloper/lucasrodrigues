@@ -4,7 +4,7 @@ import Logo from "../../icons/Logo"
 import OpenMenu from "./assets/openMenu.svg"
 import CloseMenu from "./assets/closeMenu.svg"
 
-import "../../styles/layout/header.css"
+import "./Header.css"
 
 const categories = [
     {id: "sobre", secao: "Sobre", href: "#sobre"},
