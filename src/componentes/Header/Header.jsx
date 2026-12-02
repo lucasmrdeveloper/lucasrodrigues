@@ -1,8 +1,8 @@
 import { useState } from "react"
 
 import Logo from "../../icons/Logo"
-import imgAbrir from "./assets/abrir.svg"
-import imgFechar from "./assets/fechar.svg"
+import OpenMenu from "./assets/openMenu.svg"
+import CloseMenu from "./assets/closeMenu.svg"
 
 import "../../styles/layout/header.css"
 
@@ -30,7 +30,7 @@ const Header = () => {
                     alt="Botão abrir e fechar menu mobile" 
                     onClick={() => setMenu(!menu)}
                 >
-                    <img src={!menu ? imgAbrir : imgFechar} />
+                    <img src={!menu ? OpenMenu : CloseMenu} />
                 </button>
 
                 <nav className={menu ? "header__nav header__nav--open" : "header__nav"}>
