@@ -44,10 +44,6 @@ const Header = () => {
                     alt="Botão abrir e fechar menu mobile" 
                     ref={btnAbrir}
                     onClick={() => setMenu(!menu)}
-                    style={{
-                        position: menu ? "fixed" : "static",
-                        right: "50px"
-                    }}
                 />
 
                 <nav className={menu ? "header__nav header__nav--open" : "header__nav"}>
