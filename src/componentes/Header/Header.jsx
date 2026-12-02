@@ -1,6 +1,6 @@
 import Logo from "../../icons/Logo"
 
-import { useRef, useState } from "react"
+import { useState } from "react"
 
 import imgAbrir from "./assets/abrir.svg"
 import imgFechar from "./assets/fechar.svg"
@@ -29,9 +29,8 @@ const categorias = [
 
 const Header = () => {
     const [menu, setMenu] = useState(false)
-    const navRef = useRef(null)
     
-    const handleCloseNav = () => navRef.current.classList.remove("header__nav--open")
+    const handleCloseNav = () => setMenu(false)
     
     return (
         <header className="header">
@@ -48,7 +47,7 @@ const Header = () => {
                     onClick={() => setMenu(!menu)}
                 />
 
-                <nav className={menu ? "header__nav header__nav--open" : "header__nav"} ref={navRef}>
+                <nav className={menu ? "header__nav header__nav--open" : "header__nav"}>
                     <ul className="header__categories">
                         {categorias.map(({secao, href}) => 
                             <li className="header__item" key={href}>
