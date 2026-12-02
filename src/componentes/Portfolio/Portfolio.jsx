@@ -8,11 +8,11 @@ import "../../styles/layout/portfolio.css"
 const Portfolio = () => {
     return(
         <>
-            <section id="portfolio" class="portfolio-container">
-                <div class="portfolio-box">
-                    <h1 class="portfolio-titulo">Portfólio</h1>
+            <section id="portfolio" className="portfolio-container">
+                <div className="portfolio-box">
+                    <h1 className="portfolio-titulo">Portfólio</h1>
 
-                    <div class="portfolio-projetos">
+                    <div className="portfolio-projetos">
                         <PortfolioProjeto
                             titulo="JS Debug"
                             descricao="É uma aplicação para criar console.log personalizados de forma visual, facilitando a leitura e organização de logs durante o desenvolvimento em Javascript."
