@@ -64,6 +64,10 @@ a{
 }
 
 @media (max-width: 768px) {
+    .header {
+        padding: 0 30px;
+    }
+
     .home__content {
         padding: 30px;
         text-align: center;
