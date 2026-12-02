@@ -42,18 +42,19 @@
     border-radius: 15px;
     color:#fff;
     cursor: pointer;
-    font-weight:bold;
-    padding: 15px 40px;
-    text-decoration:none;
-    text-transform:uppercase;
-    background-color: #f1f4fb08;
-    border-radius: 15px;
-    border: 1px solid #414141;
+    font-weight: 600;
+    padding: 13px 17px;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 8px;
     text-transform: capitalize;
     margin-top: 20px;
 }
 
-.home__button:hover {
+.home__button:nth-of-type(1) {
     background-color: #5271FF;
-    border: none;
+}
+
+.home__button:nth-of-type(2) {
+    border: 1px solid #414141;
 }
