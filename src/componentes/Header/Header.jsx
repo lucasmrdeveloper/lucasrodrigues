@@ -6,7 +6,7 @@ import imgFechar from "./assets/fechar.svg"
 
 import "../../styles/layout/header.css"
 
-const categorias = [
+const categories = [
     {id: "sobre", secao: "Sobre", href: "#sobre"},
     {id: "habilidades", secao: "Habilidades", href: "#informacoes"},
     {id: "projetos", secao: "Projetos", href: "#portfolio"},
@@ -35,7 +35,7 @@ const Header = () => {
 
                 <nav className={menu ? "header__nav header__nav--open" : "header__nav"}>
                     <ul className="header__categories">
-                        {categorias.map(({id, secao, href}) => 
+                        {categories.map(({id, secao, href}) => 
                             <li className="header__item" key={id}>
                                 <a 
                                     className="header__link" 
