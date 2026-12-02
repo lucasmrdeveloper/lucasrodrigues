@@ -27,6 +27,7 @@ body {
 .contatos-box {
     max-width: 1190px;
     margin: 0 auto;
+    padding: 50px;
 }
 
 .contatos-box{
@@ -57,4 +58,11 @@ a{
     .portfolio-box {
         max-width: 600px !important;
     }
+}
+
+@media (max-width: 768px) {
+    .home__content {
+        padding: 30px;
+        text-align: center;
+    } 
 }
