@@ -1,10 +1,5 @@
-// CSS
-import "../../styles/layout/habilidades.css"
-
-// Componente
 import HabilidadeItem from "./HabilidadeItem"
 
-// Icons
 import Html from "../../icons/Habilidades/Html"
 import Css from "../../icons/Habilidades/Css"
 import React from "../../icons/Habilidades/React"
@@ -14,6 +9,7 @@ import Sass from "../../icons/Habilidades/Sass"
 import Git from "../../icons/Habilidades/Git"
 import Wordpress from "../../icons/Habilidades/Wordpress"
 
+import "../../styles/layout/habilidades.css"
 
 const Habilidades = () => {
     return(

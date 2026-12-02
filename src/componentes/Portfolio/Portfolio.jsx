@@ -1,12 +1,9 @@
-// Componente
 import PortfolioProjeto from "./PortfolioProjeto"
 
-// CSS
-import "../../styles/layout/portfolio.css"
-
-// Imgs
 import jsdebug from "../../assets/portfolio/js-debug.png"
 import listatarefas from "../../assets/portfolio/lista-de-tarefas.png"
+
+import "../../styles/layout/portfolio.css"
 
 const Portfolio = () => {
     return(

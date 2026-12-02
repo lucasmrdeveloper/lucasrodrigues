@@ -1,7 +1,5 @@
-// Componentes
 import SobreTexto from "./SobreTexto"
 import Habilidades from "../Habilidades/Habilidades"
-
 
 const Sobre = () => {
     return (

@@ -1,14 +1,10 @@
-// CSS
-import "../../styles/layout/contatos.css"
-
-// Componente
 import ContatoSocial from "./ContatoSocial"
 
-// Icon
 import Linkedin from "../../icons/Contatos/Linkedin"
 import Email from "../../icons/Contatos/Email"
 import Github from "../../icons/Contatos/Github"
 
+import "../../styles/layout/contatos.css"
 
 const Contatos = () => {
     return(

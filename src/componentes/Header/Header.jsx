@@ -1,17 +1,12 @@
-// CSS
-import "../../styles/layout/header.css"
-
-// Componentes
 import Categoria from "./Categoria"
 import Logo from "../../icons/Logo"
 
-// Hook
 import { useRef, useState } from "react"
 
-// Imgs
 import imgAbrir from "../../assets/home/menu-rwd/abrir.svg"
 import imgFechar from "../../assets/home/menu-rwd/fechar.svg"
 
+import "../../styles/layout/header.css"
 
 const Header = () => {
     const [menu, setMenu] = useState(false)

@@ -1,9 +1,7 @@
-// Icons
 import React from "../../icons/Habilidades/React"
 import Js from "../../icons/Habilidades/Js"
 import Html from "../../icons/Habilidades/Html"
 import Css from "../../icons/Habilidades/Css"
-
 
 const PortfolioProjeto = ({ titulo, descricao, src, repositorio, projeto }) => {
     let stack
