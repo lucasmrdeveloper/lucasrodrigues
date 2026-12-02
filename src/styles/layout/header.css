@@ -1,32 +1,30 @@
-
-/* ----- Header ----- */
-.header-container{
+.header {
     position: absolute;
     width: 100%;
     z-index: 100;
     padding: 0 50px;
 }
 
-.header-box {
+.header__content {
     padding: 20px 0;
     display: flex;
     justify-content: space-between;
 }
 
-.header-logo-box {
+.header__brand {
     display: flex;
     width: 100%;
     gap: 20px;
 }
 
-.header-logo-nome {
+.header__name {
     align-self: center;
     background: linear-gradient(270deg, #dde6ff 0.95%, #6BBAFF 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
-.header-menu-visivel {
+.header__nav--open {
     opacity: 1;
     transform: translateX(0);
     left: 0;
@@ -38,18 +36,18 @@
     width: 100%;
 }
 
-.header-logo {
+.header__logo {
     height: 50px;
     color: rgba(22, 30, 50, 0.4);
     stroke: #6BBAFF;
 }
 
-.header-categorias-box {
+.header__nav {
     align-items: center;
     display: flex;
 }
 
-.header-categorias {
+.header__categories {
     display: flex;
     font-weight: bold;
     gap: 40px;
@@ -57,7 +55,7 @@
     text-transform: uppercase;
 }
 
-.header-categoria-link {
+.header__link {
     text-decoration: none;
     background: linear-gradient(270deg, #dde6ff 0.95%, #6BBAFF 100%);
     -webkit-background-clip: text;
@@ -66,7 +64,7 @@
     font-weight: 500;
 }
 
-.header-categoria-link::after {
+.header__link::after {
     content: '';
     display: block;
     height: 3px;
@@ -74,18 +72,18 @@
     transition: .5s;
 }
 
-.header-categoria-link:hover::after {
+.header__link:hover::after {
     background: linear-gradient(270deg, #1141BD 0.95%, #6BBAFF 100%);
 }
 
-.header-menu-rwd-btn {
+.header__menu-toggle {
     display: none;
 }
 
 
 /* ----- Portfólio ----- */
 @media (max-width:1024px) {
-    .header-categorias-box {
+    .header__nav {
         left: 0;
         position: absolute;
         opacity: 0;
@@ -96,7 +94,7 @@
         display: inline;
     }
 
-    .header-menu-rwd-btn {
+    .header__menu-toggle {
         cursor: pointer;
         display: inline;
         filter: invert();
@@ -104,7 +102,7 @@
         z-index: 100;
     }
 
-    .header-categorias {
+    .header__categories {
         align-items: center;
         backdrop-filter: blur(2px);
         background-color: rgba(22, 30, 50, 0.9);
@@ -114,14 +112,14 @@
         justify-content: center;
     }
 
-    .header-menu-visivel {
+    .header__nav--open {
         opacity: 1;
         transform: translateX(0);
     }
 }
 
 @media (max-width:480px) {
-    .header-logo-nome{
+    .header__name {
         display: none;
     }
 }

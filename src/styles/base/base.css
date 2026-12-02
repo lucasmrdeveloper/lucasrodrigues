@@ -16,13 +16,13 @@ body {
     margin: 0 auto
 }
 
-.header-box{
+.header__content {
     max-width: 1190px;
     margin: 20px auto 0;
 }
 
 .home__content,
-.header-box,
+.header__content,
 .portfolio-box,
 .contatos-box {
     max-width: 1190px;

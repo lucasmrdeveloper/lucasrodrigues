@@ -40,16 +40,16 @@ const Header = () => {
     }
 
     return(
-        <header className="header-container">
-            <div className="header-box">
-                <div className="header-logo-box">
+        <header className="header">
+            <div className="header__content">
+                <div className="header__brand">
                     <Logo />
-                    <h3 className="header-logo-nome">Lucas Rodrigues</h3>
+                    <h3 className="header__name">Lucas Rodrigues</h3>
 
                 </div>
 
                 <img 
-                    className="header-menu-rwd-btn" 
+                    className="header__menu-toggle" 
                     src={menu === false ? imgAbrir : imgFechar}
                     alt="Botão abrir e fechar menu mobile" 
                     ref={btnAbrir}
@@ -60,11 +60,11 @@ const Header = () => {
                     }}
                 />
 
-                <nav className={menu ? "header-menu-visivel" : "header-categorias-box"}>
-                    <ul className="header-categorias">
+                <nav className={menu ? "header__nav header__nav--open" : "header__nav"}>
+                    <ul className="header__categories">
                         {categorias.map(({secao, href}) => 
-                            <li className="header-categoria">
-                                <a className="header-categoria-link" href={href}>{secao}</a>
+                            <li className="header__item" key={href}>
+                                <a className="header__link" href={href}>{secao}</a>
                             </li> 
                         )}
                     </ul>
