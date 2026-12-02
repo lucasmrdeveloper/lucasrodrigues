@@ -1,4 +1,3 @@
-import Categoria from "./Categoria"
 import Logo from "../../icons/Logo"
 
 import { useRef, useState } from "react"
@@ -7,6 +6,25 @@ import imgAbrir from "../../assets/home/menu-rwd/abrir.svg"
 import imgFechar from "../../assets/home/menu-rwd/fechar.svg"
 
 import "../../styles/layout/header.css"
+
+const categorias = [
+    {
+        secao: "Sobre",
+        href: "#informacoes"
+    },
+    {
+        secao: "Habilidades",
+        href: "#informacoes"
+    },
+    {
+        secao: "Projetos",
+        href: "#portfolio"
+    },
+    {
+        secao: "Contatos",
+        href: "#contatos"
+    }
+]
 
 const Header = () => {
     const [menu, setMenu] = useState(false)
@@ -22,53 +40,37 @@ const Header = () => {
     }
 
     return(
-        <>  
-            <header className="conteudo-escondido header-container">
-                <div className="header-box">
-                    <div className="header-logo-box">
-                        <Logo />
-                        <h3 className="header-logo-nome">Lucas Rodrigues</h3>
+        <header className="conteudo-escondido header-container">
+            <div className="header-box">
+                <div className="header-logo-box">
+                    <Logo />
+                    <h3 className="header-logo-nome">Lucas Rodrigues</h3>
 
-                    </div>
-
-                    <img 
-                        className="header-menu-rwd-btn" 
-                        src={menu === false ? imgAbrir : imgFechar}
-                        alt="Botão abrir e fechar menu mobile" 
-                        ref={btnAbrir}
-                        onClick={abrir}
-                        style={{
-                            position: menu ? "fixed" : "static",
-                            right: "50px"
-                        }}
-                    />
-
-                    <nav className={menu ? "header-menu-visivel" : "header-categorias-box"}>
-                        <ul className="header-categorias">
-                            <Categoria 
-                                secao="Sobre"
-                                href="#informacoes"
-                            /> 
-
-                            <Categoria 
-                                secao="Habilidades"
-                                href="#informacoes"
-                            />                    
-
-                            <Categoria 
-                                secao="Projetos"
-                                href="#portfolio"
-                            />         
-                            
-                            <Categoria 
-                                secao="Contatos"
-                                href="#contatos"
-                            /> 
-                        </ul>
-                    </nav>
                 </div>
-            </header>
-        </>
+
+                <img 
+                    className="header-menu-rwd-btn" 
+                    src={menu === false ? imgAbrir : imgFechar}
+                    alt="Botão abrir e fechar menu mobile" 
+                    ref={btnAbrir}
+                    onClick={abrir}
+                    style={{
+                        position: menu ? "fixed" : "static",
+                        right: "50px"
+                    }}
+                />
+
+                <nav className={menu ? "header-menu-visivel" : "header-categorias-box"}>
+                    <ul className="header-categorias">
+                        {categorias.map(({secao, href}) => 
+                            <li className="header-categoria">
+                                <a className="header-categoria-link" href={href}>{secao}</a>
+                            </li> 
+                        )}
+                    </ul>
+                </nav>
+            </div>
+        </header>
     )
 }
 
