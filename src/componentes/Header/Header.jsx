@@ -28,7 +28,6 @@ const categorias = [
 
 const Header = () => {
     const [menu, setMenu] = useState(false)
-    const btnAbrir = useRef(null)
  
     return (
         <header className="header">
@@ -42,7 +41,6 @@ const Header = () => {
                     className="header__menu-toggle" 
                     src={!menu ? imgAbrir : imgFechar}
                     alt="Botão abrir e fechar menu mobile" 
-                    ref={btnAbrir}
                     onClick={() => setMenu(!menu)}
                 />
 
