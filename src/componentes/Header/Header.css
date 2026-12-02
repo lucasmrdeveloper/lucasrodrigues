@@ -77,7 +77,7 @@
     }
 
     .header__menu-toggle {
-        background-color: transparent;
+        background-color: #181a17;
         cursor: pointer;
         display: inline;
         z-index: 100;
