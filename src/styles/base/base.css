@@ -62,10 +62,3 @@ a{
         max-width: 600px !important;
     }
 }
-
-@media (max-width: 768px) {
-    .home__content {
-        padding: 30px;
-        text-align: center;
-    } 
-}
