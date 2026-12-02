@@ -8,8 +8,7 @@ import "../../styles/layout/portfolio.css"
 import jsdebug from "../../assets/portfolio/js-debug.png"
 import listatarefas from "../../assets/portfolio/lista-de-tarefas.png"
 
-
-function Portfolio() {
+const Portfolio = () => {
     return(
         <>
             <section id="portfolio" class="conteudo-escondido portfolio-container">

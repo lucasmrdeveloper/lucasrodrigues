@@ -1,4 +1,4 @@
-function ContatoSocial( {rede, link, icon: Icon} ) {
+const ContatoSocial = ({ rede, link, icon: Icon }) => {
     return(
         <>
             <div className="contato-rede">

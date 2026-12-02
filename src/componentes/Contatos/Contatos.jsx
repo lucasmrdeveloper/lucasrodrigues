@@ -10,7 +10,7 @@ import Email from "../../icons/Contatos/Email"
 import Github from "../../icons/Contatos/Github"
 
 
-function Contatos() {
+const Contatos = () => {
     return(
         <>
             <section id="contatos" className="conteudo-escondido contatos-container">

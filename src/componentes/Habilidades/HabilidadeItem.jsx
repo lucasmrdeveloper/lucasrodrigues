@@ -1,4 +1,4 @@
-function HabilidadeItem( {children} ) {
+const HabilidadeItem = ({ children }) => {
     return(
         <>
             <div className="habilidade-tecnologia">{children}</div>

@@ -5,7 +5,7 @@ import Html from "../../icons/Habilidades/Html"
 import Css from "../../icons/Habilidades/Css"
 
 
-function PortfolioProjeto( {titulo, descricao, src, repositorio, projeto} ) {
+const PortfolioProjeto = ({ titulo, descricao, src, repositorio, projeto }) => {
     let stack
 
     if (titulo === "JS Debug") {

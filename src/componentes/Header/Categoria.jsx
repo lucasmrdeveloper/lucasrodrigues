@@ -1,4 +1,4 @@
-function Categoria( {secao, href}) {
+const Categoria = ({ secao, href }) => {
     return(
         <>
             <li className="header-categoria">

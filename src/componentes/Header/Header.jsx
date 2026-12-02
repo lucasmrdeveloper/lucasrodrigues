@@ -13,12 +13,11 @@ import imgAbrir from "../../assets/home/menu-rwd/abrir.svg"
 import imgFechar from "../../assets/home/menu-rwd/fechar.svg"
 
 
-function Header() {
+const Header = () => {
     const [menu, setMenu] = useState(false)
     const btnAbrir = useRef(null)
  
-    
-    function abrir() {
+    const abrir = () => {
         if (menu === false) {
             setMenu(true)
         }

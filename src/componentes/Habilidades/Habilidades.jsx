@@ -15,7 +15,7 @@ import Git from "../../icons/Habilidades/Git"
 import Wordpress from "../../icons/Habilidades/Wordpress"
 
 
-function Habilidades() {
+const Habilidades = () => {
     return(
         <>
             <div id="habilidades"  className="habilidades">

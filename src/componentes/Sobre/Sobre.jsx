@@ -3,7 +3,7 @@ import SobreTexto from "./SobreTexto"
 import Habilidades from "../Habilidades/Habilidades"
 
 
-function Sobre() {
+const Sobre = () => {
     return (
         <>
             <section className="conteudo-escondido info-container" id="informacoes">
@@ -14,6 +14,6 @@ function Sobre() {
             </section>
         </>
     )
-}   
+}
 
 export default Sobre

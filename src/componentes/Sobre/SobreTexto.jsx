@@ -1,6 +1,6 @@
 import "../../styles/layout/sobre.css"
 
-function SobreTexto() {
+const SobreTexto = () => {
     return(
         <>
             <div id="sobre" className="sobre">
