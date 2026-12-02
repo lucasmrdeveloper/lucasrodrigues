@@ -2,8 +2,8 @@ import Logo from "../../icons/Logo"
 
 import { useRef, useState } from "react"
 
-import imgAbrir from "../../assets/home/menu-rwd/abrir.svg"
-import imgFechar from "../../assets/home/menu-rwd/fechar.svg"
+import imgAbrir from "./assets/abrir.svg"
+import imgFechar from "./assets/fechar.svg"
 
 import "../../styles/layout/header.css"
 
@@ -30,30 +30,20 @@ const Header = () => {
     const [menu, setMenu] = useState(false)
     const btnAbrir = useRef(null)
  
-    const abrir = () => {
-        if (menu === false) {
-            setMenu(true)
-        }
-        else {
-            setMenu(false)
-        }
-    }
-
-    return(
+    return (
         <header className="header">
             <div className="header__content">
                 <div className="header__brand">
                     <Logo />
                     <h3 className="header__name">Lucas Rodrigues</h3>
-
                 </div>
 
                 <img 
                     className="header__menu-toggle" 
-                    src={menu === false ? imgAbrir : imgFechar}
+                    src={!menu ? imgAbrir : imgFechar}
                     alt="Botão abrir e fechar menu mobile" 
                     ref={btnAbrir}
-                    onClick={abrir}
+                    onClick={() => setMenu(!menu)}
                     style={{
                         position: menu ? "fixed" : "static",
                         right: "50px"
