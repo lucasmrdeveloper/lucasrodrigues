@@ -14,7 +14,7 @@ const categories = [
 ]
 
 const Header = () => {
-    const [menu, setMenu] = useState(false)
+    const [isMenuOpen, setIsMenuOpen] = useState(false)
     
     return (
         <header className="header">
@@ -28,18 +28,18 @@ const Header = () => {
                     className="header__menu-toggle" 
                     type="button"
                     alt="Botão abrir e fechar menu mobile" 
-                    onClick={() => setMenu(!menu)}
+                    onClick={() => setIsMenuOpen(!menu)}
                 >
-                    <img src={!menu ? OpenMenu : CloseMenu} />
+                    <img src={isMenuOpen ? CloseMenu : OpenMenu} />
                 </button>
 
-                <nav className={menu ? "header__nav header__nav--open" : "header__nav"}>
+                <nav className={isMenuOpen ? "header__nav header__nav--open" : "header__nav"}>
                     <ul className="header__categories">
                         {categories.map(({id, secao, href}) => 
                             <li className="header__item" key={id}>
                                 <a 
                                     className="header__link" 
-                                    onClick={() => setMenu(false)}
+                                    onClick={() => setIsMenuOpen(false)}
                                     href={href}
                                 >
                                     {secao}
