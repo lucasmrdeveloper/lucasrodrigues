@@ -26,9 +26,13 @@ const categorias = [
     }
 ]
 
+
 const Header = () => {
     const [menu, setMenu] = useState(false)
- 
+    const navRef = useRef(null)
+    
+    const handleCloseNav = () => navRef.current.classList.remove("header__nav--open")
+    
     return (
         <header className="header">
             <div className="header__content">
@@ -44,11 +48,17 @@ const Header = () => {
                     onClick={() => setMenu(!menu)}
                 />
 
-                <nav className={menu ? "header__nav header__nav--open" : "header__nav"}>
+                <nav className={menu ? "header__nav header__nav--open" : "header__nav"} ref={navRef}>
                     <ul className="header__categories">
                         {categorias.map(({secao, href}) => 
                             <li className="header__item" key={href}>
-                                <a className="header__link" href={href}>{secao}</a>
+                                <a 
+                                    className="header__link" 
+                                    onClick={() => handleCloseNav()}
+                                    href={href}
+                                >
+                                    {secao}
+                                </a>
                             </li> 
                         )}
                     </ul>
