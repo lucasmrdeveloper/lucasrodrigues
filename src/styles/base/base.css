@@ -21,13 +21,16 @@ body {
     margin: 20px auto 0;
 }
 
+.home {
+    padding: 50px;
+}
+ 
 .home__content,
 .header__content,
 .portfolio-box,
 .contatos-box {
     max-width: 1190px;
     margin: 0 auto;
-    padding: 50px;
 }
 
 .contatos-box{
