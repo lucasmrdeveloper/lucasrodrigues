@@ -95,14 +95,18 @@
     }
 
     .header__menu-toggle {
+        background-color: transparent;
         cursor: pointer;
         display: inline;
-        filter: invert();
         z-index: 100;
-    }
-
-    .header__menu-toggle img {
         height: 50px;
+        border: 1px solid #2e332b;
+        border-radius: 8px;
+    }
+    
+    .header__menu-toggle img {
+        filter: invert();
+        height: 100%;
     }
 
     .header__categories {
@@ -125,7 +129,7 @@
     .header {
         padding: 0 30px;
     }
-    
+
     .header__name {
         display: none;
     }
