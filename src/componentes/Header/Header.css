@@ -122,6 +122,10 @@
 }
 
 @media (max-width:480px) {
+    .header {
+        padding: 0 30px;
+    }
+    
     .header__name {
         display: none;
     }
