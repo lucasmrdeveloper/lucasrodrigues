@@ -1,5 +1,5 @@
 /* ----- Sobre e Habilidades ----- */
-.info-container{
+.about{
     background-color: #fff !important;
 }
 
@@ -8,7 +8,7 @@
 .habilidades-titulo{
     color: #000;
 }
-.info-box {
+.about__container {
     display: flex;
     gap: 80px;
     text-align: center;
@@ -33,7 +33,7 @@
 
 
 @media (max-width:1024px) {
-    .info-box {
+    .about__container {
         flex-direction: column;
     }
 
