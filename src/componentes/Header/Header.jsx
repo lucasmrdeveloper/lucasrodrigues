@@ -1,7 +1,6 @@
-import Logo from "../../icons/Logo"
-
 import { useState } from "react"
 
+import Logo from "../../icons/Logo"
 import imgAbrir from "./assets/abrir.svg"
 import imgFechar from "./assets/fechar.svg"
 
