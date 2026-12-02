@@ -40,7 +40,7 @@ const Header = () => {
     }
 
     return(
-        <header className="conteudo-escondido header-container">
+        <header className="header-container">
             <div className="header-box">
                 <div className="header-logo-box">
                     <Logo />

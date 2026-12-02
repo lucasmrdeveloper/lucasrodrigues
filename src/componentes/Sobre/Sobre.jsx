@@ -4,7 +4,7 @@ import Habilidades from "../Habilidades/Habilidades"
 const Sobre = () => {
     return (
         <>
-            <section className="conteudo-escondido info-container" id="informacoes">
+            <section className="info-container" id="informacoes">
                 <div className="info-box" >
                     <SobreTexto />
                     <Habilidades />

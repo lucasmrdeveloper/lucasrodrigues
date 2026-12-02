@@ -8,7 +8,7 @@ import "../../styles/layout/portfolio.css"
 const Portfolio = () => {
     return(
         <>
-            <section id="portfolio" class="conteudo-escondido portfolio-container">
+            <section id="portfolio" class="portfolio-container">
                 <div class="portfolio-box">
                     <h1 class="portfolio-titulo">Portfólio</h1>
 
