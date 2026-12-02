@@ -24,18 +24,6 @@
     -webkit-text-fill-color: transparent;
 }
 
-.header__nav--open {
-    opacity: 1;
-    transform: translateX(0);
-    left: 0;
-    position: fixed;
-    opacity: 0;
-    top: 0;
-    transform: translateX(-100%);
-    transition: all 1s;
-    width: 100%;
-}
-
 .header__logo {
     height: 50px;
     color: rgba(22, 30, 50, 0.4);
@@ -64,14 +52,6 @@
     font-weight: 500;
 }
 
-.header__link::after {
-    content: '';
-    display: block;
-    height: 3px;
-    margin-top: 3px;
-    transition: .5s;
-}
-
 .header__link:hover::after {
     background: linear-gradient(270deg, #1141BD 0.95%, #6BBAFF 100%);
 }
@@ -83,15 +63,17 @@
 
 /* ----- Portfólio ----- */
 @media (max-width:1024px) {
+    .header__content {
+        position: relative;
+    }
+
     .header__nav {
-        left: 0;
+        right: 0;
         position: absolute;
         opacity: 0;
-        top: 0;
-        transform: translateX(-100%);
+        top: 90px;
         transition: all 1s;
-        width: 100%;
-        display: inline;
+        min-width: 300px;
     }
 
     .header__menu-toggle {
@@ -110,18 +92,21 @@
     }
 
     .header__categories {
-        align-items: center;
-        backdrop-filter: blur(2px);
-        background-color: rgba(22, 30, 50, 0.9);
+        background-color: #181a17;
         flex-direction: column;
-        gap: 20px;
-        height: 100vh;
+        gap: 0px;
         justify-content: center;
+        border-radius: 20px;
+        width: 100%;
+        border: 1px solid #2e332b;
+    }
+
+    .header__item {
+        padding: 15px;
     }
 
     .header__nav--open {
         opacity: 1;
-        transform: translateX(0);
     }
 }
 
