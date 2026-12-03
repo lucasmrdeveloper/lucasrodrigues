@@ -1,6 +1,6 @@
-import Linkedin from "../../../icons/Contatos/Linkedin"
-import Email from "../../../icons/Contatos/Email"
-import Github from "../../../icons/Contatos/Github"
+import Linkedin from "../icons/Linkedin"
+import Email from "../icons/Email"
+import Github from "../icons/Github"
 
 export const contacts = [
     {
