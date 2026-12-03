@@ -5,7 +5,7 @@ import { contacts } from "./data/contacts"
 import "./styles/Contacts.css"
 
 const Contacts = () => (
-    <section id="contatos" className="contatos-container">
+    <section id="contacts" className="contatos-container">
         <div className="contatos-box">
             <h2 className="contatos-titulo">Contatos</h2>
 

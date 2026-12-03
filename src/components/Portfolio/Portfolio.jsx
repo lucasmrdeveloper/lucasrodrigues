@@ -5,7 +5,7 @@ import { projects } from "./data/projects"
 import "./styles/Portfolio.css"
 
 const Portfolio = () => (
-    <section id="portfolio" className="portfolio">
+    <section id="projects" className="portfolio">
         <div className="portfolio__content">
             <h2 className="portfolio__title">Portfólio</h2>
 

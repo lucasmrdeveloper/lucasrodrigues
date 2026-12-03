@@ -8,8 +8,8 @@ const Home = () => (
             <h2 className="home__profession">Desenvolvedor Front-end | JavaScript | React | TypeScript</h2>
 
             <div className="home__actions">
-                <a className="home__button" href="#contatos">Ver projetos</a>
-                <a className="home__button" href="#contatos">Contato</a>
+                <a className="home__button" href="#projects">Ver projetos</a>
+                <a className="home__button" href="#contacts">Contato</a>
             </div>
         </div>
     </section>
