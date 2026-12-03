@@ -44,16 +44,14 @@
 }
 
 .header__link {
+    color: #d5d8cf;
     text-decoration: none;
-    background: linear-gradient(270deg, #dde6ff 0.95%, #6BBAFF 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
     text-transform: capitalize;
     font-weight: 500;
 }
 
-.header__link:hover::after {
-    background: linear-gradient(270deg, #1141BD 0.95%, #6BBAFF 100%);
+.header__link:hover {
+    color: #5271ff;
 }
 
 .header__menu-toggle {
