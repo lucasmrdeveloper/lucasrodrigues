@@ -21,9 +21,12 @@ body {
 }
 
 h2 {
-    font-size: 2.5rem;
     color: #f4f4ed;
     text-align: center;
+    font-size: clamp(31px, 4vw, 52px);
+    font-weight: 800;
+    line-height: 1.03;
+    letter-spacing: -.065em;
 }
 
 p {

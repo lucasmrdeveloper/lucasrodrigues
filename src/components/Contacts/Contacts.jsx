@@ -7,7 +7,7 @@ import "./styles/Contacts.css"
 const Contacts = () => (
     <section id="contacts" className="contatos-container">
         <div className="contatos-box">
-            <h2 className="contatos-titulo">Contatos</h2>
+            <h2 className="contatos-titulo">Contatos<span className="title-accent">.</span></h2>
 
             <div className="contatos-redes">
                 {contacts.map(({label, link, icon}) =>
