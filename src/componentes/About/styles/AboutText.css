@@ -24,12 +24,16 @@
 
 
 @media (max-width:1024px) {
-    .about__container {
+    .about__content {
         flex-direction: column;
     }
 
     .about-text {
-        text-align: center;
         width: 100%;
+        text-align: center;
+    }
+
+    .about-text__title {
+        text-align: center;
     }
 }
