@@ -18,7 +18,7 @@ const Header = () => {
         <header className="header">
             <div className="header__content">
                 <div className="header__brand">
-                    <h3 className="header__name">Lucas Rodrigues</h3>
+                    <h3 className="header__name">LR<span className="title-accent">.</span></h3>
                 </div>
 
                 <button

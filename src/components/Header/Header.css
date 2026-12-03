@@ -18,10 +18,8 @@
 }
 
 .header__name {
-    align-self: center;
-    background: linear-gradient(270deg, #dde6ff 0.95%, #6BBAFF 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: #d5d8cf;
+    font-size: 2.5rem;
 }
 
 .header__logo {
@@ -110,9 +108,5 @@
 @media (max-width:480px) {
     .header {
         padding: 0 30px;
-    }
-
-    .header__name {
-        display: none;
     }
 }
