@@ -1,21 +1,21 @@
-.habilidades {
+.skills {
     display: flex;
     flex-direction: column;
     gap: 20px;
     width: 48%;
 }
 
-.habilidades-titulo {
+.skills__title {
     text-align: left;
 }
 
-.habilidades-icones {
+.skills__icons {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
 }
 
-.habilidade-tecnologia {
+.skills__item {
     background: #f1f4fb;
     border-radius: 5px;
     outline: 2px solid transparent;
@@ -23,21 +23,21 @@
     width: 100px;
 }
 
-.habilidades-tecnologia:hover {
+.skills__item:hover {
     outline-color: #5271FF;
     transition: all 1s;
 }
 
-.habilidades-icones svg {
+.skills__icons svg {
     fill: #5271FF;
     height: 50px;
 }
 
-.habilidades-tecnologia .icone-photoshop {
+.skills__item .skills__icon--photoshop {
     fill: #0B1122;
 }
 
-.habilidades-info {
+.skills__info {
     background: rgba(22, 30, 50, 0.9);
     border-radius: 5px;
     margin-top: 15px;
@@ -46,7 +46,7 @@
     width: 100%;
 }
 
-.habilidades-btn-fechar {
+.skills__close-button {
     cursor: pointer;
     filter: invert();
     height: 25px;
@@ -55,12 +55,12 @@
     top: 10px;
 }
 
-.habilidades-texto {
+.skills__text {
     line-height: 2;
     margin-top: 20px;
 }
 
-.habilidades-fechar {
+.skills__close {
     opacity: 0;
     visibility: hidden;
     transition: all .5s;
@@ -68,15 +68,15 @@
 
 
 @media (max-width:1024px) {
-    .habilidades {
+    .skills {
         width: 100%;
     }
 
-    .habilidades-titulo {
+    .skills__title {
         text-align: center;
     }
 
-    .habilidades-icones {
+    .skills__icons {
         justify-content: center;
     }
 }

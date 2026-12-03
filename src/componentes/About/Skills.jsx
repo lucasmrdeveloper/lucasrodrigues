@@ -3,13 +3,13 @@ import { skillsIcons } from "./data/skillsIcons"
 import "./styles/Skills.css"
 
 const Skills = () => (
-    <div id="habilidades"  className="habilidades">
-        <h1 className="habilidades-titulo">Habilidades</h1>
+    <div id="habilidades" className="skills">
+        <h1 className="skills__title">Habilidades</h1>
 
-        <div className="habilidades-box">
-            <div className="habilidades-icones">
+        <div className="skills__box">
+            <div className="skills__icons">
                 {skillsIcons.map(({id, Icon}) =>
-                    <div key={id} className="habilidade-tecnologia">
+                    <div key={id} className="skills__item">
                         <Icon />
                     </div>
                 )}
