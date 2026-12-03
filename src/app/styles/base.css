@@ -2,6 +2,15 @@ body {
   
 }
 
+.home {
+    padding: 50px;
+}
+
+.about,
+.portfolio,
+.contato-box {
+    padding: 100px 50px;
+}
 
 .home__content,
 .header__content,
@@ -11,10 +20,7 @@ body {
     margin: 0 auto;
 }
 
-.portfolio__content {
-    padding: 100px 50px;
-    margin: 0 auto
-}
+
 
 .portfolio {
     background-color: #f7f8fc;
@@ -22,14 +28,6 @@ body {
 
 .header__content {
     margin: 20px auto 0;
-}
-
-.home {
-    padding: 50px;
-}
-
-.contatos-box{
-    padding: 80px 50px;
 }
 
 .portfolio__title,
