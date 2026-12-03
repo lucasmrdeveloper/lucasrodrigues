@@ -1,4 +1,4 @@
-import "../../styles/layout/sobre.css"
+import "./styles/SobreTexto.css"
 
 const SobreTexto = () => {
     return(
