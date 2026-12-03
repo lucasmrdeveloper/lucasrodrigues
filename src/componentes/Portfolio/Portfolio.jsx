@@ -1,4 +1,4 @@
-import PortfolioProjeto from "./PortfolioProjeto"
+import PortfolioProject from "./PortfolioProject"
 
 import { projects } from "./data/projects"
 
@@ -11,7 +11,7 @@ const Portfolio = () => (
 
             <div className="portfolio-projetos">
                 {projects.map(({title, description, src, stack, repository, project}) =>
-                    <PortfolioProjeto 
+                    <PortfolioProject
                         title={title}
                         description={description}
                         src={src}

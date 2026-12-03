@@ -1,4 +1,4 @@
-const PortfolioProjeto = ({ title, description, src, stack, repository, project }) => (
+const PortfolioProject = ({ title, description, src, stack, repository, project }) => (
     <div className="portfolio-projeto">
         <img className="portfolio-img" src={src} alt="Lista de tarefas"/>
     
@@ -28,4 +28,4 @@ const PortfolioProjeto = ({ title, description, src, stack, repository, project 
 )
 
 
-export default PortfolioProjeto
+export default PortfolioProject
