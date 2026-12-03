@@ -3,7 +3,7 @@ import Skills from "./Skills"
 
 const About = () => (
     <section className="about" id="informacoes">
-        <div className="about__container">
+        <div className="about__content">
             <AboutText />
             <Skills />
         </div>

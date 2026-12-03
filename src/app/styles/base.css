@@ -2,8 +2,16 @@ body {
   
 }
 
-.about__container{
+
+.home__content,
+.header__content,
+.about__content,
+.portfolio__content {
     max-width: 1190px;
+    margin: 0 auto;
+}
+
+.portfolio__content {
     padding: 100px 50px;
     margin: 0 auto
 }
@@ -11,26 +19,13 @@ body {
 .portfolio {
     background-color: #f7f8fc;
 }
-.portfolio__content {
-    padding: 100px 50px;
-    margin: 0 auto
-}
 
 .header__content {
-    max-width: 1190px;
     margin: 20px auto 0;
 }
 
 .home {
     padding: 50px;
-}
- 
-.home__content,
-.header__content,
-.portfolio__content,
-.contatos-box {
-    max-width: 1190px;
-    margin: 0 auto;
 }
 
 .contatos-box{
