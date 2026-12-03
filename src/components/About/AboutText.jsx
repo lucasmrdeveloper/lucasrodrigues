@@ -6,16 +6,15 @@ const AboutText = () => (
 
         <div className="about-text__content">
             <p className="about-text__paragraph">
-                Sou desenvolvedor front-end focado na criação de sites, sistemas web e interfaces.
+                Sou desenvolvedor front-end com foco em JavaScript, React e TypeScript.
             </p>
 
             <p className="about-text__paragraph">
-                Tenho experiência prática no desenvolvimento com React,
-                Javascript, HTML, CSS e Wordpress.
+                Ao longo da minha trajetória, atuei na construção, implementação e manutenção de projetos web.
             </p>
 
             <p className="about-text__paragraph">
-                Atualmente, meu foco está no desenvolvimento de sistemas web mais completos, aprofundando meus conhecimentos em React, Javascript moderno e integrações com APIs.
+                Atualmente, tenho aprofundado meus conhecimentos em integração com APIs REST e arquitetura front-end.
             </p>
         </div>
     </div>
