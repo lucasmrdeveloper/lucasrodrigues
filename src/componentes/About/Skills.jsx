@@ -4,7 +4,7 @@ import "./styles/Skills.css"
 
 const Skills = () => (
     <div id="habilidades" className="skills">
-        <h1 className="skills__title">Habilidades</h1>
+        <h2 className="skills__title">Habilidades</h2>
 
         <div className="skills__box">
             <div className="skills__icons">

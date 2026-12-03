@@ -2,7 +2,7 @@ import "./styles/AboutText.css"
 
 const AboutText = () => (
     <div id="about-text" className="about-text">
-        <h1 className="about-text__title">Sobre mim</h1>
+        <h2 className="about-text__title">Sobre mim</h2>
 
         <div className="about-text__content">
             <p className="about-text__paragraph">

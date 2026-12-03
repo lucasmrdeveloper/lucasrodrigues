@@ -3,7 +3,7 @@ const PortfolioProject = ({ title, description, src, stack, repository, project 
         <img className="portfolio__image" src={src} alt="Lista de tarefas"/>
     
         <div className="portfolio__details">
-            <h1 className="portfolio__project-title">{title}</h1>
+            <h3 className="portfolio__project-title">{title}</h3>
 
             <p className="portfolio__description">
                 {description}
