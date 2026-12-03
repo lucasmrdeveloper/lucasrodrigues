@@ -1,6 +1,6 @@
 import "./styles/sobre.css"
 
-const SobreTexto = () => (
+const AboutText = () => (
     <div id="about-text" className="about-text">
         <h1 className="about-text__title">Sobre mim</h1>
 
@@ -21,4 +21,4 @@ const SobreTexto = () => (
     </div>
 )
 
-export default SobreTexto
+export default AboutText
