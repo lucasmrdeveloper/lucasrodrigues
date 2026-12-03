@@ -4,7 +4,7 @@ import { contacts } from "./data/contacts"
 
 import "../../styles/layout/contatos.css"
 
-const Contatos = () => (
+const Contacts = () => (
     <section id="contatos" className="contatos-container">
         <div className="contatos-box">
             <h1 className="contatos-titulo">Contatos</h1>
@@ -22,4 +22,4 @@ const Contatos = () => (
     </section>
 )
 
-export default Contatos
+export default Contacts
