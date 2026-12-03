@@ -60,8 +60,6 @@
     display: none;
 }
 
-
-/* ----- Portfólio ----- */
 @media (max-width:1024px) {
     .header__content {
         position: relative;
