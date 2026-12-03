@@ -1,5 +1,5 @@
 body {
-  
+  background-color: #101110;
 }
 
 .home {
@@ -18,12 +18,6 @@ body {
 .portfolio__content {
     max-width: 1190px;
     margin: 0 auto;
-}
-
-
-
-.portfolio {
-    background-color: #f7f8fc;
 }
 
 .header__content {
