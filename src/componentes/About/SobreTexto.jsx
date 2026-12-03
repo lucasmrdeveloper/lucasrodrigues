@@ -1,20 +1,20 @@
 import "./styles/sobre.css"
 
 const SobreTexto = () => (
-    <div id="sobre" className="sobre">
-        <h1 className="sobre-titulo">Sobre mim</h1>
+    <div id="about-text" className="about-text">
+        <h1 className="about-text__title">Sobre mim</h1>
 
-        <div className="sobre-conteudo">
-            <p className="sobre-texto">
+        <div className="about-text__content">
+            <p className="about-text__paragraph">
                 Sou desenvolvedor front-end focado na criação de sites, sistemas web e interfaces.
             </p>
 
-            <p className="sobre-texto">
+            <p className="about-text__paragraph">
                 Tenho experiência prática no desenvolvimento com React,
                 Javascript, HTML, CSS e Wordpress.
             </p>
 
-            <p className="sobre-texto">
+            <p className="about-text__paragraph">
                 Atualmente, meu foco está no desenvolvimento de sistemas web mais completos, aprofundando meus conhecimentos em React, Javascript moderno e integrações com APIs.
             </p>
         </div>

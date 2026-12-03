@@ -3,8 +3,8 @@
     background-color: #fff !important;
 }
 
-.sobre-titulo,
-.sobre-texto,
+.about-text__title,
+.about-text__paragraph,
 .habilidades-titulo{
     color: #000;
 }
@@ -14,16 +14,16 @@
     text-align: center;
 }
 
-.sobre {
+.about-text {
     text-align: left;
     width: 48%;
 }
 
-.sobre-titulo {
+.about-text__title {
     text-align: left;
 }
 
-.sobre-conteudo {
+.about-text__content {
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -37,7 +37,7 @@
         flex-direction: column;
     }
 
-    .sobre {
+    .about-text {
         text-align: center;
         width: 100%;
     }
