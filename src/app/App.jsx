@@ -1,8 +1,8 @@
-import Header from '../componentes/Header/Header'
-import Home from '../componentes/Home/Home'
-import About from "../componentes/About/About"
-import Portfolio from '../componentes/Portfolio/Portfolio'
-import Contacts from '../componentes/Contacts/Contacts'
+import Header from '../components/Header/Header'
+import Home from '../components/Home/Home'
+import About from "../components/About/About"
+import Portfolio from '../components/Portfolio/Portfolio'
+import Contacts from '../components/Contacts/Contacts'
 
 import "./styles/reset.css"
 import "./styles/base.css"
