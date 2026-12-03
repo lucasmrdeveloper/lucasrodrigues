@@ -18,10 +18,6 @@
     letter-spacing: -.092em;
     margin: 22px 0 21px;
     font-weight: 800;
-    
-    background: linear-gradient(270deg, #dde6ff 0.95%, #6BBAFF 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
     margin-bottom: 10px;
 }
 
