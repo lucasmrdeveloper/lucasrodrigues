@@ -36,6 +36,7 @@
 }
 
 .header__categories {
+    padding: 10px;
     display: flex;
     font-weight: bold;
     gap: 40px;
@@ -69,7 +70,7 @@
         opacity: 0;
         top: 90px;
         transition: all 1s;
-        min-width: 300px;
+        min-width: 320px;
     }
 
     .header__menu-toggle {
