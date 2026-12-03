@@ -1,38 +1,28 @@
 import PortfolioProjeto from "./PortfolioProjeto"
 
-import jsdebug from "../../assets/portfolio/js-debug.png"
-import listatarefas from "../../assets/portfolio/lista-de-tarefas.png"
+import { projects } from "./data/projects"
 
 import "../../styles/layout/portfolio.css"
 
-const Portfolio = () => {
-    return(
-        <>
-            <section id="portfolio" className="portfolio-container">
-                <div className="portfolio-box">
-                    <h1 className="portfolio-titulo">Portfólio</h1>
+const Portfolio = () => (
+    <section id="portfolio" className="portfolio-container">
+        <div className="portfolio-box">
+            <h1 className="portfolio-titulo">Portfólio</h1>
 
-                    <div className="portfolio-projetos">
-                        <PortfolioProjeto
-                            titulo="JS Debug"
-                            descricao="É uma aplicação para criar console.log personalizados de forma visual, facilitando a leitura e organização de logs durante o desenvolvimento em Javascript."
-                            src={jsdebug}
-                            repositorio="https://github.com/lucasmrdeveloper/JS-Debug"
-                            projeto="https://js-debug.vercel.app/"
-                        />
-
-                        <PortfolioProjeto
-                            titulo="Lista de Tarefas"
-                            descricao="Este projeto é uma aplicação de gerenciamento de tarefas, oferecendo uma interface intuitiva e amigável para os usuários controlarem suas atividades diárias."
-                            src={listatarefas}
-                            repositorio="https://github.com/lucasmrdeveloper/to-do"
-                            projeto="https://lucasmrdeveloper.github.io/to-do/"
-                        />
-                    </div>
-                </div>
-            </section>
-        </>
-    )
-}
+            <div className="portfolio-projetos">
+                {projects.map(({title, description, src, stack, repository, project}) =>
+                    <PortfolioProjeto 
+                        title={title}
+                        description={description}
+                        src={src}
+                        stack={stack}
+                        repository={repository}
+                        project={project}
+                    />
+                )}
+            </div>
+        </div>
+    </section>
+)
 
 export default Portfolio
