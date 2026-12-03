@@ -3,8 +3,6 @@ import "./Home.css"
 const Home = () => (
     <section className="home">
         <div className="home__content">
-            <img className="home__image" src="/desenvolvedor.png" alt="Desenvolvedor"/>
-
             <h1 className="home__name">Lucas Rodrigues</h1>
 
             <h3 className="home__profession">Desenvolvedor Front-end | JavaScript | React | TypeScript</h3>
