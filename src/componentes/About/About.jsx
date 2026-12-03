@@ -1,11 +1,11 @@
 import SobreTexto from "./SobreTexto"
-import Habilidades from "./Habilidades"
+import Skills from "./Skills"
 
 const About = () => (
     <section className="about" id="informacoes">
         <div className="about__container">
             <SobreTexto />
-            <Habilidades />
+            <Skills />
         </div>
     </section>
 )

@@ -1,8 +1,8 @@
 import { skillsIcons } from "./data/skillsIcons"
 
-import "./styles/habilidades.css"
+import "./styles/Skills.css"
 
-const Habilidades = () => (
+const Skills = () => (
     <div id="habilidades"  className="habilidades">
         <h1 className="habilidades-titulo">Habilidades</h1>
 
@@ -18,4 +18,4 @@ const Habilidades = () => (
     </div>
 )
 
-export default Habilidades
+export default Skills
