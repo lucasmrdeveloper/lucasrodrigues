@@ -1,4 +1,4 @@
-import "./styles/sobre.css"
+import "./styles/AboutText.css"
 
 const AboutText = () => (
     <div id="about-text" className="about-text">
