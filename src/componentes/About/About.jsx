@@ -1,7 +1,7 @@
 import SobreTexto from "./SobreTexto"
 import Habilidades from "../Habilidades/Habilidades"
 
-const Sobre = () => (
+const About = () => (
     <section className="about" id="informacoes">
         <div className="about__container">
             <SobreTexto />
@@ -10,4 +10,4 @@ const Sobre = () => (
     </section>
 )
 
-export default Sobre
+export default About

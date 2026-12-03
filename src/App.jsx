@@ -1,6 +1,6 @@
 import Header from './componentes/Header/Header'
 import Home from './componentes/Home/Home'
-import Sobre from "./componentes/Sobre/Sobre"
+import About from "./componentes/About/About"
 import Portfolio from './componentes/Portfolio/Portfolio'
 import Contatos from './componentes/Contatos/Contatos'
 
@@ -12,7 +12,7 @@ function App() {
     <>
       <Header />
       <Home />
-      <Sobre />
+      <About />
       <Portfolio />
       <Contatos />
     </>
