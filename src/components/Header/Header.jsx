@@ -1,6 +1,5 @@
 import { useState } from "react"
 
-import Logo from "../../icons/Logo"
 import OpenMenu from "./assets/openMenu.svg"
 import CloseMenu from "./assets/closeMenu.svg"
 
@@ -19,7 +18,6 @@ const Header = () => {
         <header className="header">
             <div className="header__content">
                 <div className="header__brand">
-                    <Logo />
                     <h3 className="header__name">Lucas Rodrigues</h3>
                 </div>
 
