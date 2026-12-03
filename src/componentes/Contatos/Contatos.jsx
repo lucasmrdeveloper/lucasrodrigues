@@ -1,41 +1,25 @@
 import ContatoSocial from "./ContatoSocial"
 
-import Linkedin from "../../icons/Contatos/Linkedin"
-import Email from "../../icons/Contatos/Email"
-import Github from "../../icons/Contatos/Github"
+import { contacts } from "./data/contacts"
 
 import "../../styles/layout/contatos.css"
 
-const Contatos = () => {
-    return(
-        <>
-            <section id="contatos" className="contatos-container">
-                <div className="contatos-box">
-                    <h1 className="contatos-titulo">Contatos</h1>
+const Contatos = () => (
+    <section id="contatos" className="contatos-container">
+        <div className="contatos-box">
+            <h1 className="contatos-titulo">Contatos</h1>
 
-                    <div className="contatos-redes">
-                        <ContatoSocial 
-                            rede="Linkedin"
-                            link="https://www.linkedin.com/in/lucasrodriguesmr"
-                            icon={Linkedin}
-                        /> 
-
-                        <ContatoSocial 
-                            rede="GitHub"
-                            link="https://github.com/lucasmrdeveloper"
-                            icon={Github}
-                        />
-
-                        <ContatoSocial 
-                            rede="Email"
-                            link="lucasrodrigues.mr@gmail.com"
-                            icon={Email}
-                        /> 
-                    </div>
-                </div>
-            </section>
-        </>
-    )
-}
+            <div className="contatos-redes">
+                {contacts.map(({label, link, icon}) =>
+                    <ContatoSocial 
+                        label={label}
+                        link={link}
+                        icon={icon}
+                    /> 
+                )}
+            </div>
+        </div>
+    </section>
+)
 
 export default Contatos
