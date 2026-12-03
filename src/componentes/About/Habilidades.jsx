@@ -1,5 +1,3 @@
-import HabilidadeItem from "./HabilidadeItem"
-
 import Html from "../../icons/Habilidades/Html"
 import Css from "../../icons/Habilidades/Css"
 import React from "../../icons/Habilidades/React"
@@ -11,50 +9,29 @@ import Wordpress from "../../icons/Habilidades/Wordpress"
 
 import "./styles/habilidades.css"
 
-const Habilidades = () => {
-    return(
-        <>
-            <div id="habilidades"  className="habilidades">
-                <h1 className="habilidades-titulo">Habilidades</h1>
+const skillsIcons = [
+    {id: "html", icon: <Html />},
+    {id: "css", icon: <Css />},
+    {id: "javascript", icon: <Js />},
+    {id: "react", icon: <React />},
+    {id: "tailwind", icon: <Tailwind />},
+    {id: "sass", icon: <Sass />},
+    {id: "git", icon: <Git />},
+    {id: "wordpress", icon: <Wordpress />},
+]
 
-                <div className="habilidades-box">
-                    <div className="habilidades-icones">
-                        <HabilidadeItem>
-                            <Html />
-                        </HabilidadeItem>
-                        
-                        <HabilidadeItem >
-                            <Css />
-                        </HabilidadeItem>
+const Habilidades = () => (
+    <div id="habilidades"  className="habilidades">
+        <h1 className="habilidades-titulo">Habilidades</h1>
 
-                        <HabilidadeItem>
-                            <Js />
-                        </HabilidadeItem>
-
-                        <HabilidadeItem>
-                            <React />
-                        </HabilidadeItem>
-
-                        <HabilidadeItem>
-                            <Tailwind />
-                        </HabilidadeItem>
-
-                        <HabilidadeItem>
-                            <Sass />
-                        </HabilidadeItem>
-                
-                        <HabilidadeItem>
-                            <Git />
-                        </HabilidadeItem>
-
-                        <HabilidadeItem>
-                            <Wordpress />
-                        </HabilidadeItem>
-                    </div>
-                </div>
+        <div className="habilidades-box">
+            <div className="habilidades-icones">
+                {skillsIcons.map(({id, icon}) =>
+                    <div key={id} className="habilidade-tecnologia">{icon}</div>
+                )}
             </div>
-        </>
-    )
-}
+        </div>
+    </div>
+)
 
 export default Habilidades
