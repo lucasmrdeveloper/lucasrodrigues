@@ -1,11 +1,11 @@
-import Html from "../../../icons/Habilidades/Html"
-import Css from "../../../icons/Habilidades/Css"
-import React from "../../../icons/Habilidades/React"
-import Js from "../../../icons/Habilidades/Js"
-import Tailwind from "../../../icons/Habilidades/Tailwind"
-import Sass from "../../../icons/Habilidades/Sass"
-import Git from "../../../icons/Habilidades/Git"
-import Wordpress from "../../../icons/Habilidades/Wordpress"
+import Html from "../../../icons/Html"
+import Css from "../../../icons/Css"
+import React from "../../../icons/React"
+import Js from "../../../icons/Js"
+import Tailwind from "../../../icons/Tailwind"
+import Sass from "../../../icons/Sass"
+import Git from "../../../icons/Git"
+import Wordpress from "../../../icons/Wordpress"
 
 export const skillsIcons = [
     {id: "html", Icon: Html},
