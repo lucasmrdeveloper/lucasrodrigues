@@ -1,23 +1,23 @@
 const PortfolioProject = ({ title, description, src, stack, repository, project }) => (
-    <div className="portfolio-projeto">
-        <img className="portfolio-img" src={src} alt="Lista de tarefas"/>
+    <div className="portfolio__project">
+        <img className="portfolio__image" src={src} alt="Lista de tarefas"/>
     
-        <div className="portfolio-sobre">
-            <h1 className="portfolio-sobre-titulo">{title}</h1>
+        <div className="portfolio__details">
+            <h1 className="portfolio__project-title">{title}</h1>
 
-            <p className="portfolio-descricao">
+            <p className="portfolio__description">
                 {description}
             </p>
 
-            <div className="portfolio-links">
-                <a className="portfolio-link" href={project}>Acessar Projeto</a>
-                <a className="portfolio-link" href={repository}>Acessar Repositório</a>
+            <div className="portfolio__links">
+                <a className="portfolio__link" href={project}>Acessar Projeto</a>
+                <a className="portfolio__link" href={repository}>Acessar Repositório</a>
             </div>
 
-            <div className="portfolio-stack">
-                <h3 className="portfolio-stack-titulo">Tecnologias Utilizadas</h3> 
+            <div className="portfolio__stack">
+                <h3 className="portfolio__stack-title">Tecnologias Utilizadas</h3>
 
-                <div className="portfolio-stack-itens">
+                <div className="portfolio__stack-items">
                     {stack.map((Icon, index) =>
                         <Icon key={index} />
                     )}

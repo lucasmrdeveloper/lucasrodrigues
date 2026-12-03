@@ -5,11 +5,11 @@ import { projects } from "./data/projects"
 import "./styles/portfolio.css"
 
 const Portfolio = () => (
-    <section id="portfolio" className="portfolio-container">
-        <div className="portfolio-box">
-            <h1 className="portfolio-titulo">Portfólio</h1>
+    <section id="portfolio" className="portfolio">
+        <div className="portfolio__content">
+            <h1 className="portfolio__title">Portfólio</h1>
 
-            <div className="portfolio-projetos">
+            <div className="portfolio__projects">
                 {projects.map(({title, description, src, stack, repository, project}) =>
                     <PortfolioProject
                         title={title}
