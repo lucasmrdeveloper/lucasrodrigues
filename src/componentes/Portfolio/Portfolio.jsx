@@ -2,7 +2,7 @@ import PortfolioProject from "./PortfolioProject"
 
 import { projects } from "./data/projects"
 
-import "./styles/portfolio.css"
+import "./styles/Portfolio.css"
 
 const Portfolio = () => (
     <section id="portfolio" className="portfolio">
