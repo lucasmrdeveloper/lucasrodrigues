@@ -2,7 +2,7 @@ import ContatoSocial from "./ContatoSocial"
 
 import { contacts } from "./data/contacts"
 
-import "../../styles/layout/contatos.css"
+import "./styles/Contacts.css"
 
 const Contacts = () => (
     <section id="contatos" className="contatos-container">
