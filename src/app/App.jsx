@@ -4,8 +4,8 @@ import About from "../componentes/About/About"
 import Portfolio from '../componentes/Portfolio/Portfolio'
 import Contacts from '../componentes/Contacts/Contacts'
 
-import "./styles/base/reset.css"
-import "./styles/base/base.css"
+import "./styles/reset.css"
+import "./styles/base.css"
 
 function App() {
   return (
