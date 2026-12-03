@@ -1,5 +1,5 @@
 import SobreTexto from "./SobreTexto"
-import Habilidades from "../Habilidades/Habilidades"
+import Habilidades from "./Habilidades"
 
 const About = () => (
     <section className="about" id="informacoes">

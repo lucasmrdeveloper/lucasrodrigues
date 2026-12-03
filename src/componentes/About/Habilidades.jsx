@@ -9,7 +9,7 @@ import Sass from "../../icons/Habilidades/Sass"
 import Git from "../../icons/Habilidades/Git"
 import Wordpress from "../../icons/Habilidades/Wordpress"
 
-import "../../styles/layout/habilidades.css"
+import "./styles/habilidades.css"
 
 const Habilidades = () => {
     return(
