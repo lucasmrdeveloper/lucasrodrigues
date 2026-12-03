@@ -1,4 +1,4 @@
-import ContatoSocial from "./ContatoSocial"
+import ContactLink from "./ContactLink"
 
 import { contacts } from "./data/contacts"
 
@@ -11,7 +11,7 @@ const Contacts = () => (
 
             <div className="contatos-redes">
                 {contacts.map(({label, link, icon}) =>
-                    <ContatoSocial 
+                    <ContactLink 
                         label={label}
                         link={link}
                         icon={icon}
