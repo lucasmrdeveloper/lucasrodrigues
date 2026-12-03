@@ -7,10 +7,9 @@ import CloseMenu from "./assets/closeMenu.svg"
 import "./Header.css"
 
 const categories = [
-    {id: "sobre", secao: "Sobre", href: "#sobre"},
-    {id: "habilidades", secao: "Habilidades", href: "#informacoes"},
-    {id: "projetos", secao: "Projetos", href: "#portfolio"},
-    {id: "contatos", secao: "Contatos", href: "#contatos"}
+    {id: "about", section: "Sobre", href: "#about"},
+    {id: "projects", section: "Projetos", href: "#projects"},
+    {id: "contacts", section: "Contatos", href: "#contacts"}
 ]
 
 const Header = () => {
@@ -35,14 +34,14 @@ const Header = () => {
 
                 <nav className={isMenuOpen ? "header__nav header__nav--open" : "header__nav"}>
                     <ul className="header__categories">
-                        {categories.map(({id, secao, href}) => 
+                        {categories.map(({id, section, href}) => 
                             <li className="header__item" key={id}>
                                 <a 
                                     className="header__link" 
                                     onClick={() => setIsMenuOpen(false)}
                                     href={href}
                                 >
-                                    {secao}
+                                    {section}
                                 </a>
                             </li> 
                         )}
