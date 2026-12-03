@@ -7,16 +7,14 @@ import Contacts from '../componentes/Contacts/Contacts'
 import "./styles/reset.css"
 import "./styles/base.css"
 
-function App() {
-  return (
-    <>
-      <Header />
-      <Home />
-      <About />
-      <Portfolio />
-      <Contacts />
-    </>
-  )
-}
+const App = () => (
+  <>
+    <Header />
+    <Home />
+    <About />
+    <Portfolio />
+    <Contacts />
+  </>
+)
 
 export default App
