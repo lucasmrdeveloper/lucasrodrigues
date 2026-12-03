@@ -20,6 +20,10 @@ body {
     margin: 0 auto;
 }
 
+p {
+    color: #a9ada4;
+}
+
 .header__content {
     margin: 20px auto 0;
 }
