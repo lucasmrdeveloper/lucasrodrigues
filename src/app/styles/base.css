@@ -26,11 +26,15 @@ body {
 .portfolio__title,
 .contacts__title {
     color: #f4f4ed;
-    text-align: center;
     font-size: clamp(31px, 4vw, 52px);
     font-weight: 800;
     line-height: 1.03;
     letter-spacing: -.065em;
+}
+
+.portfolio__title,
+.contacts__title {
+    text-align: center;
 }
 
 p {
