@@ -22,7 +22,6 @@
 }
 
 .portfolio__image {
-    filter: drop-shadow(2px 4px 6px #e5e5e5);
     border-radius: 5px;
     width: 390px;
 }
