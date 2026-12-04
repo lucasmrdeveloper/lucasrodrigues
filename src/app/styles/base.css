@@ -20,7 +20,9 @@ body {
     color: #5271ff;
 }
 
-h2 {
+.about-text__title,
+.skills__title,
+.contatos-titulo {
     color: #f4f4ed;
     text-align: center;
     font-size: clamp(31px, 4vw, 52px);
