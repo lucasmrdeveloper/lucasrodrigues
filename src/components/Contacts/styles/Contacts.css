@@ -1,17 +1,17 @@
-.contatos-box{
+.contacts__content {
     align-items: center;
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-.contatos-redes{
+.contacts__links {
    display: grid;
    grid-template-columns: repeat(3, 1fr);
    gap: 20px;
 }
 
-.contato-rede{
+.contact-link {
     align-items: center;
     background-color: #f1f4fb;
     border-radius: 10px;
@@ -22,11 +22,11 @@
     width: 120px;
 }
 
-.contato-rede:hover{
+.contact-link:hover {
     outline-color: #5271FF;
 }
 
-.contato-rede-link{
+.contact-link__action {
     color: #000;
     display: flex;
     flex-direction: column;
@@ -36,29 +36,29 @@
     text-decoration: none;
 }
 
-.contato-rede-img{
+.contact-link__icon {
     align-self: center;
     color: #5271FF;
     width: 35px;
 }
 
-.contato-rede-subtitulo{
+.contact-link__title {
     font-size: 1rem;
     font-weight: normal;
 }
 
 
 @media (max-width:480px){
-    .contatos-redes{
+    .contacts__links {
         grid-template-columns: 1fr;
         width: 100%;
     }
     
-    .contato-rede{
+    .contact-link {
         width: 100%;
     }
 
-    .contato-rede-link{
+    .contact-link__action {
         flex-direction: row;
         align-items: center;
     }

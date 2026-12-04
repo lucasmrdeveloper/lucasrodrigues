@@ -1,7 +1,7 @@
 const Linkedin = (props) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className="contato-rede-img"
+    className="contact-link__icon"
     viewBox="0 0 24 24"
     {...props}
   >

@@ -5,13 +5,13 @@ import { contacts } from "./data/contacts"
 import "./styles/Contacts.css"
 
 const Contacts = () => (
-    <section id="contacts" className="contatos-container">
-        <div className="contatos-box">
-            <h2 className="contatos-titulo">Contatos<span className="title-accent">.</span></h2>
+    <section id="contacts" className="contacts">
+        <div className="contacts__content">
+            <h2 className="contacts__title">Contatos<span className="title-accent">.</span></h2>
 
-            <div className="contatos-redes">
+            <div className="contacts__links">
                 {contacts.map(({label, link, icon}) =>
-                    <ContactLink 
+                    <ContactLink
                         label={label}
                         link={link}
                         icon={icon}

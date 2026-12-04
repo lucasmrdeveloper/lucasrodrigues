@@ -4,14 +4,15 @@ body {
 
 .about,
 .portfolio,
-.contato-box {
+.contacts {
     padding: 100px 50px;
 }
 
 .home__content,
 .header__content,
 .about__content,
-.portfolio__content {
+.portfolio__content,
+.contacts__content {
     max-width: 1190px;
     margin: 0 auto;
 }
@@ -22,7 +23,7 @@ body {
 
 .about-text__title,
 .skills__title,
-.contatos-titulo {
+.contacts__title {
     color: #f4f4ed;
     text-align: center;
     font-size: clamp(31px, 4vw, 52px);
