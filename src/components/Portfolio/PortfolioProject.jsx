@@ -9,11 +9,6 @@ const PortfolioProject = ({ title, description, src, stack, repository, project 
                 {description}
             </p>
 
-            <div className="portfolio__links">
-                <a className="portfolio__link" href={project}>Acessar Projeto</a>
-                <a className="portfolio__link" href={repository}>Acessar Repositório</a>
-            </div>
-
             <div className="portfolio__stack">
                 <h3 className="portfolio__stack-title">Tecnologias Utilizadas</h3>
 
@@ -22,6 +17,11 @@ const PortfolioProject = ({ title, description, src, stack, repository, project 
                         <Icon key={index} />
                     )}
                 </div>
+            </div>
+
+            <div className="portfolio__links">
+                <a className="portfolio__link" href={project}>Acessar Projeto</a>
+                <a className="portfolio__link" href={repository}>Acessar Repositório</a>
             </div>
         </div>
     </div>
