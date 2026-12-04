@@ -22,6 +22,11 @@
     font-size: 2rem;
 }
 
+.portfolio__stack-title {
+    color: #f4f4ed;
+    font-size: 1.2rem;
+}
+
 .portfolio__project:nth-of-type(2) {
     flex-direction: row-reverse;
 }
