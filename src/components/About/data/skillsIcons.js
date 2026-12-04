@@ -8,12 +8,12 @@ import Git from "../../../icons/Git"
 import Wordpress from "../../../icons/Wordpress"
 
 export const skillsIcons = [
-    {id: "html", Icon: Html},
-    {id: "css", Icon: Css},
-    {id: "javascript", Icon: Js},
-    {id: "react", Icon: React},
-    {id: "tailwind", Icon: Tailwind},
-    {id: "sass", Icon: Sass},
-    {id: "git", Icon: Git},
-    {id: "wordpress", Icon: Wordpress},
+    {id: "html", label: "HTML", Icon: Html},
+    {id: "css", label: "CSS", Icon: Css},
+    {id: "javascript", label: "JavaScript", Icon: Js},
+    {id: "react", label: "React", Icon: React},
+    {id: "tailwind", label: "Tailwind", Icon: Tailwind},
+    {id: "sass", label: "Sass", Icon: Sass},
+    {id: "git", label: "Git", Icon: Git},
+    {id: "wordpress", label: "WordPress", Icon: Wordpress},
 ]

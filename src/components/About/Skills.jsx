@@ -8,9 +8,11 @@ const Skills = () => (
 
         <div className="skills__box">
             <div className="skills__icons">
-                {skillsIcons.map(({id, Icon}) =>
+                {skillsIcons.map(({label, id, Icon}) =>
                     <div key={id} className="skills__item">
                         <Icon />
+                        
+                        {label}
                     </div>
                 )}
             </div>
