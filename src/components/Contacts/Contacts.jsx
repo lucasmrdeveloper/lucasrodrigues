@@ -10,8 +10,9 @@ const Contacts = () => (
             <h2 className="contacts__title">Contatos<span className="title-accent">.</span></h2>
 
             <div className="contacts__links">
-                {contacts.map(({label, link, icon}) =>
+                {contacts.map(({id, label, link, icon}) =>
                     <ContactLink
+                        key={id}
                         label={label}
                         link={link}
                         icon={icon}
