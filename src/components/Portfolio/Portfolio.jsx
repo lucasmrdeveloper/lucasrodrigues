@@ -10,8 +10,9 @@ const Portfolio = () => (
             <h2 className="portfolio__title">Portfólio<span className="title-accent">.</span></h2>
 
             <div className="portfolio__projects">
-                {projects.map(({title, description, src, stack, repository, project}) =>
+                {projects.map(({id, title, description, src, stack, repository, project}) =>
                     <PortfolioProject
+                        key={id}
                         title={title}
                         description={description}
                         src={src}

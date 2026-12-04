@@ -8,6 +8,7 @@ import Css from "../../../icons/Css"
 
 export const projects = [
     {
+        id: "jsdebug",
         title: "JS Debug",
         description: "É uma aplicação para criar console.log personalizados de forma visual, facilitando a leitura e organização de logs durante o desenvolvimento em Javascript.",
         src: jsdebug,
@@ -16,6 +17,7 @@ export const projects = [
         project: "https://js-debug.vercel.app/"
     },
     {
+        id: "to-do",
         title: "Lista de Tarefas",
         description: "Este projeto é uma aplicação de gerenciamento de tarefas, oferecendo uma interface intuitiva e amigável para os usuários controlarem suas atividades diárias.",
         src: listaTarefa,
