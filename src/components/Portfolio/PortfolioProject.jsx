@@ -1,7 +1,5 @@
 const PortfolioProject = ({ title, description, src, stack, repository, project }) => (
     <div className="portfolio__project">
-        <img className="portfolio__image" src={src} alt="Lista de tarefas"/>
-    
         <div className="portfolio__details">
             <h3 className="portfolio__project-title">{title}</h3>
 
@@ -24,6 +22,8 @@ const PortfolioProject = ({ title, description, src, stack, repository, project 
                 <a className="portfolio__link" href={repository}>Acessar Repositório</a>
             </div>
         </div>
+        
+        <img className="portfolio__image" src={src} alt="Lista de tarefas"/>
     </div>
 )
 

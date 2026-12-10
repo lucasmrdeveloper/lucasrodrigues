@@ -33,7 +33,7 @@
 
 .portfolio__image {
     border-radius: 5px;
-    width: 390px;
+    max-width: 650px;
 }
 
 .portfolio__description {
