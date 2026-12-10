@@ -1,4 +1,3 @@
-import jsdebug from "../../../assets/portfolio/js-debug.png"
 import listaTarefa from "../../../assets/portfolio/lista-de-tarefas.png"
 
 import JavaScript from "../../../icons/JavaScript"
