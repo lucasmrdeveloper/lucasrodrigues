@@ -14,7 +14,7 @@ const AboutText = () => (
             </p>
 
             <p className="about-text__paragraph">
-                Atualmente, tenho aprofundado meus conhecimentos em integração com APIs REST e arquitetura front-end.
+                Atualmente, tenho aprofundado meus conhecimentos no consumo e integração de APIs REST e arquitetura front-end.
             </p>
         </div>
     </div>
