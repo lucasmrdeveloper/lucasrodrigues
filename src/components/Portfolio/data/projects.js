@@ -10,7 +10,7 @@ export const projects = [
     {
         id: "jsdebug",
         title: "JS Debug",
-        description: "É uma aplicação para criar console.log personalizados de forma visual, facilitando a leitura e organização de logs durante o desenvolvimento em Javascript.",
+        description: "É uma aplicação para facilitar o entendimento do fluxo do código no JavaScript, usando mensagens estilizadas no console.log().",
         src: "jsdebug.png",
         stack: [React, Js, Html, Css],
         repository: "https://github.com/lucasmrdeveloper/JS-Debug",
