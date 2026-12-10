@@ -7,6 +7,7 @@ import Tailwind from "../../../icons/Tailwind"
 import Sass from "../../../icons/Sass"
 import Git from "../../../icons/Git"
 import WordPress from "../../../icons/WordPress"
+import Node from "../../../icons/Node"
 
 export const skillsIcons = [
     {id: "html", label: "HTML", Icon: HTML},
@@ -14,6 +15,7 @@ export const skillsIcons = [
     {id: "javascript", label: "JavaScript", Icon: JavaScript},
     {id: "react", label: "React", Icon: React},
     {id: "typescript", label: "TypeScript", Icon: TypeScript},
+    {id: "node", label: "Node", Icon: Node},
     {id: "tailwind", label: "Tailwind", Icon: Tailwind},
     {id: "sass", label: "Sass", Icon: Sass},
     {id: "git", label: "Git", Icon: Git},
