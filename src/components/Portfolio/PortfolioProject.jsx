@@ -12,7 +12,10 @@ const PortfolioProject = ({ title, description, src, stack, repository, project 
 
                 <div className="portfolio__stack-items">
                     {stack.map((Icon, index) =>
-                        <Icon key={index} />
+                        <div className="portfolio__stack-item">  
+                            <Icon key={index} />
+                            {stack[index].name}
+                        </div>
                     )}
                 </div>
             </div>
