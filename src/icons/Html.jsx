@@ -1,4 +1,4 @@
-const Html = (props) => (
+const HTML = (props) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     x="0px"
@@ -15,4 +15,4 @@ const Html = (props) => (
   </svg>
 )
 
-export default Html
+export default HTML
