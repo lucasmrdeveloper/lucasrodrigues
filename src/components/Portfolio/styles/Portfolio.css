@@ -120,10 +120,6 @@
 }
 
 @media (max-width: 480px) {
-    .portfolio {
-        padding: 100px 30px !important;
-    }
-
     .portfolio__project {
         gap: 10px;
     }
