@@ -85,7 +85,7 @@
 
 @media (max-width:1024px) {
     .portfolio__project{
-        flex-direction: column !important;
+        flex-direction: column-reverse !important;
     }
     
     .portfolio__image{
@@ -107,5 +107,15 @@
 
     .portfolio__stack-items{
         justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .portfolio {
+        padding: 100px 30px !important;
+    }
+
+    .portfolio__project {
+        gap: 10px;
     }
 }
