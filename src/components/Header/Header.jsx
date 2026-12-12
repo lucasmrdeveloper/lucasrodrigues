@@ -17,9 +17,7 @@ const Header = () => {
     return (
         <header className="header">
             <div className="header__content">
-                <div className="header__brand">
-                    <h3 className="header__name">LR<span className="title-accent">.</span></h3>
-                </div>
+                <img src="./logo.png" className="header__logo" alt="logo" />
 
                 <button
                     className="header__menu-toggle" 

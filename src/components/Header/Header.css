@@ -11,21 +11,8 @@
     justify-content: space-between;
 }
 
-.header__brand {
-    display: flex;
-    width: 100%;
-    gap: 20px;
-}
-
-.header__name {
-    color: #d5d8cf;
-    font-size: 2.5rem;
-}
-
 .header__logo {
-    height: 50px;
-    color: rgba(22, 30, 50, 0.4);
-    stroke: #6BBAFF;
+    height: 40px;
 }
 
 .header__nav {
