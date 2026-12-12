@@ -1,5 +1,3 @@
-import listaTarefa from "../../../assets/portfolio/lista-de-tarefas.png"
-
 export const projects = [
     {
         id: "jsdebug",
@@ -9,14 +7,5 @@ export const projects = [
         stack: ["react", "javascript", "html", "css"],
         repository: "https://github.com/lucasmrdeveloper/jsdebug",
         project: "https://jsdebug.vercel.app/"
-    },
-    {
-        id: "to-do",
-        title: "Lista de Tarefas",
-        description: "Este projeto é uma aplicação de gerenciamento de tarefas, oferecendo uma interface intuitiva e amigável para os usuários controlarem suas atividades diárias.",
-        src: listaTarefa,
-        stack: ["javascript", "html", "css"],
-        repository: "https://github.com/lucasmrdeveloper/to-do",
-        project: "https://lucasmrdeveloper.github.io/to-do/"
     }
 ]
