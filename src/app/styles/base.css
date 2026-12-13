@@ -38,11 +38,7 @@ body {
 }
 
 p {
-    color: #a9ada4;
-}
-
-@media (max-width: 768px) {
-
+    color: #c8cdc1;
 }
 
 @media (max-width: 480px) {
